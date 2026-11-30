@@ -8,7 +8,8 @@
     "dsh-tools": "bin/dsh-tools.js"
   },
   "exports": {
-    ".": "./src/tools.js"
+    ".": "./src/tools.js",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "bin",
@@ -20,7 +21,8 @@
     "README.pt.md",
     "README.hi.md",
     "docs/assets/*",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "locale/*.json"
   ],
   "engines": {
     "node": ">=24.9.0"
@@ -45,5 +47,9 @@
   },
   "scripts": {
     "test": "node --test test/*.test.js"
+  },
+  "author": {
+    "name": "PerryLink",
+    "url": "https://github.com/PerryLink"
   }
 }

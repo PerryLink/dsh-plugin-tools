@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin Tools",
+    "description": "One command to inspect the DeepSeek Harness plugin developer toolchain: which tools are installed, what the environment is missing and which install command to run next — it checks and prints, never installs."
+  }
+}
