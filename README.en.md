@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: one list for nine known tools — the 3×3 catalog grid marks whether each declares pkg or bin, and the install command below is stamped executed: false — it stops at stdout and never calls npm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: one list for nine known tools — the 3×3 catalog grid marks whether each declares pkg or bin, and the install command below is stamped executed: false — it stops at stdout and never calls npm">
 </picture>
 
 # dsh-plugin-tools
@@ -36,14 +36,14 @@ npx dsh-plugin-tools list   # or run it once without installing
 `dsh-plugin-tools` is the catalog, preflight checker, and install cheat sheet for the DSH plugin developer toolchain. `dsh-tools list` shows the package name, executable name, and role of each of the nine known tools, plus whether it is already installed on this machine; `dsh-tools doctor` checks the four prerequisites Node, npm, dsh, and git; `dsh-tools install <tool>` and `dsh-tools update` print the exact `npm install -g` command to run. It never contacts the npm registry, never writes a file, and does not audit packages, touch the host, or produce scores or rankings.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools structure: a KNOWN[9] capability matrix with id / pkg / bin / installed columns — installed can only be yes / no, or unknown when bin is null — beside the list, doctor, install and update exits and their exit codes, all draining into the executed: false print boundary">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools structure: a KNOWN[9] capability matrix with id / pkg / bin / installed columns — installed can only be yes / no, or unknown when bin is null — beside the list, doctor, install and update exits and their exit codes, all draining into the executed: false print boundary">
 </picture>
 
 ## Three-step setup
 
 
-![dsh-plugin-tools: real terminal run](docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
 *Animated replay of a real run in this repository (2026-11-21).*
 

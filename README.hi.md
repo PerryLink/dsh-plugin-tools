@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: नौ ज्ञात टूल्स की एक सूची — 3×3 कैटलॉग ग्रिड बताता है कि किसने pkg या bin घोषित किया है, और नीचे का install कमांड executed: false की मुहर के साथ stdout पर रुक जाता है, npm को कभी नहीं बुलाता">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: नौ ज्ञात टूल्स की एक सूची — 3×3 कैटलॉग ग्रिड बताता है कि किसने pkg या bin घोषित किया है, और नीचे का install कमांड executed: false की मुहर के साथ stdout पर रुक जाता है, npm को कभी नहीं बुलाता">
 </picture>
 
 # dsh-plugin-tools
@@ -36,11 +36,11 @@ npx dsh-plugin-tools list   # या बिना इंस्टॉल कि�
 `dsh-plugin-tools` DSH प्लगइन डेवलपर टूलचेन का कैटलॉग, प्रीफ़्लाइट चेकर और इंस्टॉल गाइड है। `dsh-tools list` नौ ज्ञात टूल्स में से हर एक का पैकेज नाम, एक्ज़ीक्यूटेबल नाम और भूमिका दिखाता है, और यह भी कि वह इस मशीन पर पहले से इंस्टॉल है या नहीं; `dsh-tools doctor` चार पूर्वापेक्षाएँ जाँचता है — Node, npm, dsh और git; `dsh-tools install <tool>` और `dsh-tools update` चलाने वाला सटीक `npm install -g` कमांड छापते हैं। यह npm रजिस्ट्री से कभी संपर्क नहीं करता, कोई फ़ाइल नहीं लिखता, और न पैकेज ऑडिट करता है, न होस्ट को छूता है, न स्कोर या रैंकिंग बनाता है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools की संरचना: KNOWN[9] क्षमता मैट्रिक्स — id / pkg / bin / installed; installed केवल yes / no हो सकता है, या bin के बिना unknown — साथ में list, doctor, install और update के निकास और उनके exit कोड, सब executed: false की प्रिंट सीमा में मिलते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools की संरचना: KNOWN[9] क्षमता मैट्रिक्स — id / pkg / bin / installed; installed केवल yes / no हो सकता है, या bin के बिना unknown — साथ में list, doctor, install और update के निकास और उनके exit कोड, सब executed: false की प्रिंट सीमा में मिलते हैं">
 </picture>
 
-![dsh-plugin-tools का असली टर्मिनल रन](docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
 *इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
 

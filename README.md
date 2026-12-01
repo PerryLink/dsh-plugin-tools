@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-plugin-tools-hero-zh-light.webp" width="100%" alt="dsh-plugin-tools：九个已知工具的一张清单——右侧 3×3 目录网格标出每个工具是否声明了 pkg 与 bin，下方打印 install 命令并盖上 executed: false，命令停在 stdout，不调用 npm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-zh-light.webp" width="100%" alt="dsh-plugin-tools：九个已知工具的一张清单——右侧 3×3 目录网格标出每个工具是否声明了 pkg 与 bin，下方打印 install 命令并盖上 executed: false，命令停在 stdout，不调用 npm">
 </picture>
 
 # dsh-plugin-tools
@@ -36,14 +36,14 @@ npx dsh-plugin-tools list   # 或者不安装，临时跑一次
 `dsh-plugin-tools` 是 DSH 插件开发工具链的目录、体检器和安装说明书。`dsh-tools list` 列出九个已知工具的包名、可执行文件名和职责，并标出本机是否已经装好；`dsh-tools doctor` 检查 Node、npm、dsh、git 四项前提；`dsh-tools install <tool>` 与 `dsh-tools update` 把该执行的 `npm install -g` 命令原样打印出来。它不访问 npm registry、不写任何文件，也不审计包、不碰宿主、不评分排名。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools 结构：KNOWN[9] 能力矩阵，id / pkg / bin / installed 四列，installed 只可能是 yes / no，或缺 bin 时的 unknown；右侧是 list、doctor、install、update 四种出口与各自退出码，全部汇入 executed: false 的打印边界">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools 结构：KNOWN[9] 能力矩阵，id / pkg / bin / installed 四列，installed 只可能是 yes / no，或缺 bin 时的 unknown；右侧是 list、doctor、install、update 四种出口与各自退出码，全部汇入 executed: false 的打印边界">
 </picture>
 
 ## 三步上手
 
 
-![dsh-plugin-tools 真实终端运行](docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
 *本仓库真实运行的动图回放（2026-11-21）。*
 

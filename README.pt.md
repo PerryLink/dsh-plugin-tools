@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: uma única lista para nove ferramentas conhecidas — a grade de catálogo 3×3 marca se cada uma declara pkg ou bin, e o comando de instalação abaixo recebe o selo executed: false — para no stdout e nunca chama o npm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: uma única lista para nove ferramentas conhecidas — a grade de catálogo 3×3 marca se cada uma declara pkg ou bin, e o comando de instalação abaixo recebe o selo executed: false — para no stdout e nunca chama o npm">
 </picture>
 
 # dsh-plugin-tools
@@ -36,11 +36,11 @@ npx dsh-plugin-tools list   # ou execute uma vez sem instalar
 `dsh-plugin-tools` é o catálogo, o verificador prévio e o guia de instalação da cadeia de ferramentas para plugins do DSH. `dsh-tools list` mostra o nome do pacote, o nome do executável e a função de cada uma das nove ferramentas conhecidas, além de indicar se ela já está instalada nesta máquina; `dsh-tools doctor` verifica os quatro pré-requisitos Node, npm, dsh e git; `dsh-tools install <tool>` e `dsh-tools update` imprimem o comando exato `npm install -g` a executar. Ele nunca acessa o registro do npm, nunca grava um arquivo e não audita pacotes, não mexe no host nem produz pontuações ou rankings.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-plugin-tools: uma matriz de capacidades KNOWN[9] com as colunas id / pkg / bin / installed — installed só pode ser yes / no, ou unknown quando falta bin — ao lado das saídas list, doctor, install e update com seus códigos de saída, todas desaguando no limite de impressão executed: false">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-plugin-tools: uma matriz de capacidades KNOWN[9] com as colunas id / pkg / bin / installed — installed só pode ser yes / no, ou unknown quando falta bin — ao lado das saídas list, doctor, install e update com seus códigos de saída, todas desaguando no limite de impressão executed: false">
 </picture>
 
-![dsh-plugin-tools: execução real de terminal](docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
 *Repetição animada de uma execução real deste repositório (2026-11-21).*
 
