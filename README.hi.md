@@ -11,7 +11,7 @@
 
 `dsh-tools` एक ज़ीरो-डिपेंडेंसी npx यूटिलिटी है: यह सिर्फ़ जाँचती और छापती है — कभी खुद इंस्टॉल या अपडेट नहीं करती, और हर `npm install -g` पंक्ति आप खुद चलाते हैं।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.4-alpha.4` (2026-12-05).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
