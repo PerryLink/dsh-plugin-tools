@@ -11,6 +11,8 @@
 
 `dsh-tools` एक ज़ीरो-डिपेंडेंसी npx यूटिलिटी है: यह सिर्फ़ जाँचती और छापती है — कभी खुद इंस्टॉल या अपडेट नहीं करती, और हर `npm install -g` पंक्ति आप खुद चलाते हैं।
 
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.4-alpha.4` (2026-12-05).
+
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -43,7 +45,6 @@ npx dsh-plugin-tools list   # या बिना इंस्टॉल कि�
 ![dsh-plugin-tools का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
 *इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
-
 
 ## तीन चरणों में शुरुआत
 
@@ -146,7 +147,7 @@ npx dsh-plugin-tools list   # या बिना इंस्टॉल कि�
 {
   "schema": "dsh-plugin-tools/1",
   "tool": "dsh-plugin-tools",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "generatedAt": "2026-11-06T05:00:00.000Z",
   "status": "pass-with-warnings",
   "checks": [

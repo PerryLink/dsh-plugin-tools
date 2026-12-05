@@ -11,6 +11,8 @@
 
 `dsh-tools` 是一个零依赖的 npx 小工具：它只检查、只打印，绝不替你安装或更新——每条 `npm install -g` 都由你亲手执行。
 
+最近一次核验：DeepSeek Harness `dsh-v0.2.4-alpha.4`（2026-12-05）。
+
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -41,7 +43,6 @@ npx dsh-plugin-tools list   # 或者不安装，临时跑一次
 </picture>
 
 ## 三步上手
-
 
 ![dsh-plugin-tools 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
@@ -146,7 +147,7 @@ npx dsh-plugin-tools list   # 或者不安装，临时跑一次
 {
   "schema": "dsh-plugin-tools/1",
   "tool": "dsh-plugin-tools",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "generatedAt": "2026-11-06T05:00:00.000Z",
   "status": "pass-with-warnings",
   "checks": [
