@@ -11,7 +11,7 @@
 
 `dsh-tools` is a zero-dependency npx utility: it inspects and prints only — it never installs or updates anything, and every `npm install -g` line is yours to run.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -147,7 +147,7 @@ npx dsh-plugin-tools list   # or run it once without installing
 {
   "schema": "dsh-plugin-tools/1",
   "tool": "dsh-plugin-tools",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "generatedAt": "2026-11-06T05:00:00.000Z",
   "status": "pass-with-warnings",
   "checks": [
