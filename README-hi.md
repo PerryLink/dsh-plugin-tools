@@ -42,9 +42,9 @@ npx dsh-plugin-tools list   # या बिना इंस्टॉल कि�
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="dsh-plugin-tools की संरचना: KNOWN[9] क्षमता मैट्रिक्स — id / pkg / bin / installed; installed केवल yes / no हो सकता है, या bin के बिना unknown — साथ में list, doctor, install और update के निकास और उनके exit कोड, सब executed: false की प्रिंट सीमा में मिलते हैं">
 </picture>
 
-![dsh-plugin-tools का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
-*इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
+*इस रिपॉज़िटरी के इलस्ट्रेटिव मॉकअप का एनिमेटेड रीप्ले (2026-11-21)।*
 
 ## तीन चरणों में शुरुआत
 

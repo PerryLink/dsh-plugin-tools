@@ -42,9 +42,9 @@ npx dsh-plugin-tools list   # ou execute uma vez sem instalar
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-plugin-tools: uma matriz de capacidades KNOWN[9] com as colunas id / pkg / bin / installed — installed só pode ser yes / no, ou unknown quando falta bin — ao lado das saídas list, doctor, install e update com seus códigos de saída, todas desaguando no limite de impressão executed: false">
 </picture>
 
-![dsh-plugin-tools: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
-*Repetição animada de uma execução real deste repositório (2026-11-21).*
+*Repetição animada de uma mockup ilustrativo (saída real renderizada) deste repositório (2026-11-21).*
 
 ## Instalação em três passos
 

@@ -44,9 +44,9 @@ npx dsh-plugin-tools list   # 或者不安装，临时跑一次
 
 ## 三步上手
 
-![dsh-plugin-tools 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
+![dsh-plugin-tools 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-demo.gif)
 
-*本仓库真实运行的动图回放（2026-11-21）。*
+*示意动图（Illustrative mockup，2026-11-21 由真实命令输出渲染；不是真实截图）。*
 
 1. **安装**（前置要求：Node ≥24.9.0，见 `package.json` 的 `engines.node`）：
 
