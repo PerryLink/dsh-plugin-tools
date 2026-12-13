@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-tools",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "List, diagnose, and install the DeepSeek Harness plugin developer tools.",
   "license": "Apache-2.0",
   "type": "module",
@@ -16,10 +16,10 @@
     "src",
     "LICENSE",
     "README.md",
-    "README.en.md",
-    "README.es.md",
-    "README.pt.md",
-    "README.hi.md",
+    "README-en.md",
+    "README-es.md",
+    "README-pt.md",
+    "README-hi.md",
     "docs/assets/*",
     "CHANGELOG.md",
     "locale/*.json"
