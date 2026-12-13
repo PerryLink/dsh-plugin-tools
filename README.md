@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-zh-light.webp" width="100%" alt="dsh-plugin-tools：九个已知工具的一张清单——右侧 3×3 目录网格标出每个工具是否声明了 pkg 与 bin，下方打印 install 命令并盖上 executed: false，命令停在 stdout，不调用 npm">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-tool-card-2026-12-13.png" width="100%" alt="dsh-plugin-tools 真实工具结果卡片（DeepSeek Harness Web UI）：展开的 bash 调用，显示 node bin/dsh-tools.js list 的真实输出——九个工具的 pkg / bin / installed 清单与末尾的 install 提示">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：DeepSeek Harness Web UI 中 <code>bash</code> 工具结果卡片的真实渲染——命令 <code>node bin/dsh-tools.js list</code> 在本仓目录里真实执行，卡片显示它的真实输出（九个工具的 pkg / bin / installed 清单与末尾的 install 提示）。会话由这次真实输出构建成 v4 fixture，经宿主校验后在隔离 <code>DSH_HOME</code> 中渲染，并由 Playwright 截取；命令、选择器、断言与 sha256 记录在仓库根目录的 <code>capture.json</code>。原来的生成式 hero 仍是示意素材，保留在 <code>docs/assets/</code> 供旧链接使用。</sub>
 
 # dsh-plugin-tools
 
@@ -227,7 +226,7 @@ node bin/dsh-tools.js list --json                   # 本地直接运行
 | `src/tools.js` | `KNOWN` 清单、参数解析与 list / doctor / install / update 实现 |
 | `test/tools.test.js` | 3 个 `node:test` 用例（list / install / doctor） |
 | `scripts/gen-readme-assets.py` | 生成四张 hero webp 与深浅双版 flow-v5 SVG（Python + Pillow） |
-| `docs/assets/` | 生成的 `dsh-plugin-tools-hero-{zh,en}-{light,dark}.webp` 与 `dsh-plugin-tools-flow-v5-{light,dark}.svg` |
+| `docs/assets/` | 真实工具结果卡片截图 `dsh-plugin-tools-tool-card-2026-12-13.png`，以及生成的 `dsh-plugin-tools-hero-{zh,en}-{light,dark}.webp` 与 `dsh-plugin-tools-flow-v5-{light,dark}.svg` |
 | `.github/workflows/test.yml` | CI：Node 20 与 24 上跑 `npm test` |
 
 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成，可重复执行：`python scripts/gen-readme-assets.py`。脚本启动时探测 msyh.ttc / msyhbd.ttc / consola.ttf，找不到会直接报错退出；hero 分 zh / en 两版，结构图只含命令 token 与简短中文注记，五语共用同一对文件。

@@ -1,0 +1,94 @@
+{
+  "schema": "dsh-capture/v1",
+  "repository": "dsh-plugin-tools",
+  "storyboard": [
+    "$ node bin/dsh-tools.js list"
+  ],
+  "commands": [
+    "node bin/dsh-tools.js list"
+  ],
+  "size": {
+    "hero": "1440x900"
+  },
+  "illustrative": true,
+  "illustrativeNote": "Only the generated hero / structure / demo artwork under docs/assets is illustrative. The realCaptures entry below is a REAL screenshot of the DeepSeek Harness Web UI rendering a genuine CLI run captured through the toolview pipeline (the session is a host-validated v4 fixture built from the real output).",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-plugin-tools-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "surface": "DeepSeek Harness Web UI conversation: completed turn -> \"执行了命令\" shell-command activity group -> bash tool-result card (terminal card with command, cwd and real output)",
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T14:52:40.727Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-dsh-plugin-tools-20261213",
+      "session_fixture": "built under an isolated DSH_HOME (mktemp -d /tmp/cli-card-home-XXXX) and not committed; the screenshot, this record and the inline spec are the committed evidence",
+      "session_builder": "make-session.mjs from the toolview capture pipeline, validated before write with the shipped v4 reader restoreReleasedV4Artifact",
+      "tool": "bash",
+      "tool_args": {
+        "command": "node bin/dsh-tools.js list",
+        "description": "List DSH plugin toolchain tools and install state"
+      },
+      "command": "node bin/dsh-tools.js list",
+      "cwd": "/mnt/d/Projects/dsh/plugins/dsh-plugin-tools",
+      "generation_command": "DSH_HOME=<isolated> node --import tsx/esm apps/cli/src/bin.ts web --no-open --port 3197  # then node capture-bash.mjs <token-url-file> <session-id> bash <out.png> <facts.json>",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "input_construction": "The session is a replay fixture: the bash tool call's arguments are the real command `node bin/dsh-tools.js list` run from the repository root, and the tool/result text is the genuine stdout/stderr/exit-code of that real local run, shaped exactly like the host renderResult() (stdout, marked [stderr] section, [exit code: N] only on failure). . No output line was invented.",
+      "spec": {
+        "id": "toolview-dsh-plugin-tools-20261213",
+        "cwd": "/mnt/d/Projects/dsh/plugins/dsh-plugin-tools",
+        "createdAt": 1797173000000,
+        "title": "看清 DSH 插件工具链里哪些工具已经装了",
+        "prompt": "帮我用 dsh-tools 看一下这条插件开发工具链里，哪些工具已经装上、哪些还没有。",
+        "steps": [
+          {
+            "tool": "bash",
+            "args": {
+              "command": "node bin/dsh-tools.js list",
+              "description": "List DSH plugin toolchain tools and install state"
+            },
+            "result": "tool              package                 installed  role\nstart            dsh-plugin-start        no         scaffold a plugin\nready            dsh-plugin-ready        no         static preflight\ndev              dsh-plugin-dev          no         unified dispatcher\ntools            dsh-plugin-tools        no         toolchain manager\nprimer           dsh-primer              unknown    learn/plan/scaffold knowledge\nclinic           dsh-clinic              no         static + host-contract checks\ntest-drive       dsh-test-drive          unknown    isolated install/smoke (C3)\ncodemod          dsh-codemod             no         version migration\nstandards        -                       unknown    ENTRY/FLOW/BOOST spec and entry-validate\n\ninstall with: npm install -g <package>  (the command is not executed here)\n"
+          }
+        ],
+        "finalText": "这是 dsh-tools list 的真实输出：九个工具的 pkg / bin / installed 一目了然，末尾那句 install 提示说明它只打印命令、不执行安装。"
+      },
+      "selectors": {
+        "bash_card": "[data-sample=\"bash\"]",
+        "bash_card_ok": "[data-sample=\"bash\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"commands\"]",
+        "expand_card": "[data-sample=\"bash\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single keyed bash toolview card [data-sample=\"bash\"]",
+        "card data-state == \"ok\" (data-variant \"bash\")",
+        "card innerText contains the real command and its real output: \"the nine-tool pkg / bin / installed catalogue and the trailing install hint\"",
+        "the command's real local exit code was 0 and no [exit code] marker is present in the result text",
+        "the command runs against this repository checkout",
+        "zero page errors; viewport 1440x900; PNG <= 400 KB"
+      ],
+      "fact_checks": {
+        "card_state": "ok",
+        "card_variant": "bash",
+        "card_text_samples": [
+          "tool",
+          "package",
+          "installed",
+          "install with: npm install -g"
+        ],
+        "page_errors": 0,
+        "png_bytes": 105904,
+        "png_within_400kb": true
+      },
+      "image_sha256": "757f2ab4aa9ff3cc230e28046b5911e6a53514962e358fbbbd2bdcd8a3cd29fc",
+      "image_bytes": 105904,
+      "spec_sha256": "4dba41861977e2e0f3d9c6362653f2829339b2ccde58400fa8f38f8dce38d555",
+      "session_fixture_sha256": "e022abb635dec18627edc0b64ae2395c09d899fb1f3a4790a3790f5a4571ef59",
+      "alt": "dsh-plugin-tools real tool-result card: the bash tool-row expanded in the DeepSeek Harness Web UI, showing the genuine output of node bin/dsh-tools.js list — the nine-tool pkg / bin / installed catalogue and the trailing install hint",
+      "caption": "Real screenshot (2026-12-13, DSH dsh-v0.3.0-rc.1): the DeepSeek Harness Web UI rendering the bash tool-result card for node bin/dsh-tools.js list, really executed in this repository. The session is a host-validated v4 fixture built from that real output, rendered under an isolated DSH_HOME and captured with Playwright — not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-plugin-tools-tool-card-2026-12-13.png"
+}

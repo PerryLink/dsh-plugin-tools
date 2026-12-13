@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.11] - 2026-12-13
+
+### Changed
+
+- Docs: the README image is now a **real tool-result-card screenshot** (`docs/assets/dsh-plugin-tools-tool-card-2026-12-13.png`), captured from the DeepSeek Harness Web UI after really running `node bin/dsh-tools.js list` in this repository (the command inspects the local toolchain; there is no external plugin target). The session is a host-validated v4 fixture built from the genuine command output, rendered under an isolated `DSH_HOME` and captured with Playwright; `capture.json` and `screenshots.json` record the command, selectors, assertions and sha256. The generated hero artwork remains available for old links.
+
 ## [0.2.10] - 2026-12-13
 
 ### Fixed

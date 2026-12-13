@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: नौ ज्ञात टूल्स की एक सूची — 3×3 कैटलॉग ग्रिड बताता है कि किसने pkg या bin घोषित किया है, और नीचे का install कमांड executed: false की मुहर के साथ stdout पर रुक जाता है, npm को कभी नहीं बुलाता">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-tool-card-2026-12-13.png" width="100%" alt="dsh-plugin-tools वास्तविक टूल-परिणाम कार्ड (DeepSeek Harness Web UI): खुला bash कॉल जो node bin/dsh-tools.js list का असली आउटपुट दिखाता है — नौ टूल्स की pkg / bin / installed सूची और अंत में install संकेत">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): DeepSeek Harness Web UI में <code>bash</code> टूल-परिणाम कार्ड का वास्तविक रेंडर — कमांड <code>node bin/dsh-tools.js list</code> इस रिपॉज़िटरी में सचमुच चलाया गया और कार्ड उसका असली आउटपुट दिखाता है (नौ टूल्स की pkg / bin / installed सूची और अंत में install संकेत)। सत्र इसी वास्तविक आउटपुट से बने host-validated v4 fixture के रूप में बनाया गया, अलग <code>DSH_HOME</code> में रेंडर हुआ और Playwright से कैप्चर किया गया; कमांड, सिलेक्टर, assertions और sha256 रिपॉज़िटरी रूट के <code>capture.json</code> में दर्ज हैं। जनरेट किया गया hero अब भी एक illustrative संपत्ति है जो पुराने लिंक के लिए <code>docs/assets/</code> में रखी गई है।</sub>
 
 # dsh-plugin-tools
 
@@ -227,7 +226,7 @@ node bin/dsh-tools.js list --json                   # रेपो से सी
 | `src/tools.js` | `KNOWN` सूची, आर्ग्युमेंट पार्सिंग और list / doctor / install / update |
 | `test/tools.test.js` | 3 `node:test` केस (list / install / doctor) |
 | `scripts/gen-readme-assets.py` | चार hero webp और हल्के/गहरे flow-v5 SVG बनाता है (Python + Pillow) |
-| `docs/assets/` | बने हुए `dsh-plugin-tools-hero-{zh,en}-{light,dark}.webp` और `dsh-plugin-tools-flow-v5-{light,dark}.svg` |
+| `docs/assets/` | वास्तविक टूल-परिणाम कार्ड स्क्रीनशॉट `dsh-plugin-tools-tool-card-2026-12-13.png`, साथ में बने `dsh-plugin-tools-hero-{zh,en}-{light,dark}.webp` और `dsh-plugin-tools-flow-v5-{light,dark}.svg` |
 | `.github/workflows/test.yml` | CI: Node 20 और 24 पर `npm test` |
 
 चित्र [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनते हैं और कभी भी दोबारा बनाए जा सकते हैं: `python scripts/gen-readme-assets.py`। स्क्रिप्ट शुरू में msyh.ttc / msyhbd.ttc / consola.ttf खोजती है और कोई न मिलने पर त्रुटि के साथ बंद हो जाती है; hero zh और en संस्करणों में है, जबकि संरचना वाला SVG केवल कमांड टोकन और छोटी चीनी टिप्पणियाँ रखता है और पाँचों README भाषाएँ उसे साझा करती हैं।

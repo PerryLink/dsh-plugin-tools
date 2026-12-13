@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-hero-en-light.webp" width="100%" alt="dsh-plugin-tools: una sola lista para nueve herramientas conocidas — la cuadrícula de catálogo 3×3 marca si cada una declara pkg o bin, y el comando de instalación de abajo lleva el sello executed: false — se detiene en stdout y nunca llama a npm">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-tools/main/docs/assets/dsh-plugin-tools-tool-card-2026-12-13.png" width="100%" alt="dsh-plugin-tools tarjeta real de resultado de herramienta (interfaz Web de DeepSeek Harness): la llamada bash expandida mostrando la salida real de node bin/dsh-tools.js list — el catálogo pkg / bin / installed de las nueve herramientas y la pista install final">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): la interfaz Web de DeepSeek Harness mostrando la tarjeta de resultado de la herramienta <code>bash</code> — el comando <code>node bin/dsh-tools.js list</code> se ejecutó de verdad en este repositorio y la tarjeta muestra su salida real (el catálogo pkg / bin / installed de las nueve herramientas y la pista install final). La sesión se construyó como un fixture v4 validado por el host a partir de esa salida real, se renderizó bajo un <code>DSH_HOME</code> aislado y se capturó con Playwright; el comando, los selectores, las aserciones y el sha256 están en <code>capture.json</code>, en la raíz del repositorio. La imagen hero generada sigue siendo un recurso ilustrativo conservado en <code>docs/assets/</code> para enlaces antiguos.</sub>
 
 # dsh-plugin-tools
 
@@ -227,7 +226,7 @@ Sin paso de compilación: ESM puro, con `bin/dsh-tools.js` y `src/tools.js` como
 | `src/tools.js` | catálogo `KNOWN`, análisis de argumentos y list / doctor / install / update |
 | `test/tools.test.js` | 3 casos de `node:test` (list / install / doctor) |
 | `scripts/gen-readme-assets.py` | genera los cuatro hero webp y los SVG flow-v5 claro/oscuro (Python + Pillow) |
-| `docs/assets/` | los `dsh-plugin-tools-hero-{zh,en}-{light,dark}.webp` y `dsh-plugin-tools-flow-v5-{light,dark}.svg` generados |
+| `docs/assets/` | la captura real de la tarjeta de resultado `dsh-plugin-tools-tool-card-2026-12-13.png`, más los `dsh-plugin-tools-hero-{zh,en}-{light,dark}.webp` y `dsh-plugin-tools-flow-v5-{light,dark}.svg` generados |
 | `.github/workflows/test.yml` | CI: ejecuta `npm test` en Node 20 y 24 |
 
 Las imágenes se generan de forma programática con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) y pueden regenerarse cuando haga falta: `python scripts/gen-readme-assets.py`. El script detecta msyh.ttc / msyhbd.ttc / consola.ttf al arrancar y termina con error si falta alguno; el hero existe en versiones zh y en, mientras que el SVG de estructura contiene solo tokens de comandos y notas breves en chino, y lo comparten los cinco idiomas del README.
