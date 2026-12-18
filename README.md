@@ -10,7 +10,7 @@
 
 `dsh-tools` 是一个零依赖的 npx 小工具：它只检查、只打印，绝不替你安装或更新——每条 `npm install -g` 都由你亲手执行。
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -233,7 +233,7 @@ node bin/dsh-tools.js list --json                   # 本地直接运行
 
 ## 兼容性
 
-- DeepSeek Harness：`dsh-v0.3.0-rc.1`（2026-12-13 验证）
+- DeepSeek Harness：`dsh-v0.3.0-rc.4`（2026-12-18 验证）
 - Node 与运行时要求：见 `package.json#engines`
 
 
