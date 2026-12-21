@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 
-const BIN = new URL('../bin/dsh-tools.js', import.meta.url).pathname
+const BIN = fileURLToPath(new URL('../bin/dsh-tools.js', import.meta.url))
 
 test('list --json includes the family and does not install', () => {
   const out = spawnSync(process.execPath, [BIN, 'list', '--json'], { encoding: 'utf8' })
