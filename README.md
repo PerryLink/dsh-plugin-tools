@@ -6,6 +6,8 @@
 
 # dsh-plugin-tools
 
+> **工具链收敛提示**：本工具能力已并入统一开发 CLI **`dsh-dev`**（`PerryLink/dsh-dev`）。新项目推荐直接使用 `npx dsh-dev tools`；本仓库保留为历史兼容入口（不执行 `npm unpublish`）。
+
 **一条命令看清 DSH 插件开发工具链：谁已经装了、环境差什么、下一步该敲哪条命令。**
 
 `dsh-tools` 是一个零依赖的 npx 小工具：它只检查、只打印，绝不替你安装或更新——每条 `npm install -g` 都由你亲手执行。
