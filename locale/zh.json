@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "插件工具",
-    "description": "一条命令看清 DSH 插件开发工具链：哪些工具已安装、环境还缺什么、下一步该敲哪条命令；只检查、只打印，绝不代为安装。"
+    "description": "一条命令盘点 DSH 插件开发工具链：列出已安装状态、诊断 Node/npm/dsh/git 前提环境，并输出可直接复制执行的安装与更新命令。",
+    "detail": "零依赖、离线运行的工具链目录与体检 CLI（list / doctor / install / update），支持 --json 机器可读输出（schema: dsh-plugin-tools/1），所有安装命令均以只打印模式交由开发者手动确认执行。"
   }
 }
