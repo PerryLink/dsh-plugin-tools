@@ -9,7 +9,7 @@ DeepSeek Harness प्लगइन डेवलपर टूलचेन का
 [简体中文](README.md) · [English](README-en.md) · हिन्दी · [कॉन्फ़िगरेशन](docs/configuration.md) · [प्लगइन परिवार](docs/family.md)
 
 <!-- automd:compat -->
-**Compatibility**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.3.0-rc.4` (2026-12-18)
+**Compatibility**: DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.4.0-alpha.1` (2026-12-24)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -84,7 +84,7 @@ dsh-tools update
 
 | आवश्यकता | समर्थित सीमा |
 |---|---|
-| लक्षित DeepSeek Harness | `>=0.3.0-rc.4 <0.4.0-0` |
+| लक्षित DeepSeek Harness | `>=0.4.0-alpha.1 <0.5.0-0` |
 | Node.js | `>=24.9.0 <25` |
 | रनटाइम रूप | शून्य-निर्भरता Node ESM CLI (`bin/dsh-tools.js`) |
 

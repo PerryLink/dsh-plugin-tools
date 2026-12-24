@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-tools",
-  "version": "0.2.15",
+  "version": "0.2.16",
   "description": "List, diagnose, and install the DeepSeek Harness plugin developer tools.",
   "license": "Apache-2.0",
   "type": "module",
@@ -27,7 +27,7 @@
   ],
   "engines": {
     "node": ">=24.9.0 <25",
-    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
   },
   "repository": {
     "type": "git",
