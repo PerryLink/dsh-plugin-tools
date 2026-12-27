@@ -44,7 +44,8 @@
     "toolchain",
     "tools",
     "cli",
-    "doctor"
+    "doctor",
+    "perrylink"
   ],
   "publishConfig": {
     "access": "public"

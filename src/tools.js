@@ -64,7 +64,14 @@ export function doctor() {
   const major = Number(process.versions.node.split('.')[0])
   const node = { id: 'node', status: major >= 20 ? 'pass' : 'fail', detail: `Node ${process.versions.node}; >=20 required` }
   const npm = { id: 'npm', status: hasCommand('npm') ? 'pass' : 'fail', detail: 'npm is required for publishing' }
-  const dsh = { id: 'dsh', status: hasCommand('dsh') ? 'pass' : 'warn', detail: 'dsh CLI is needed for profile/host tests' }
+  const dshInstalled = hasCommand('dsh')
+  let dshDetail = 'dsh CLI is needed for profile/host tests'
+  if (dshInstalled) {
+    const ver = spawnSync('dsh', ['--version'], { encoding: 'utf8', timeout: 5000 })
+    const line = ver.status === 0 && typeof ver.stdout === 'string' ? ver.stdout.trim().split(/\r?\n/u)[0] : ''
+    dshDetail = line ? `dsh CLI available (${line})` : 'dsh CLI available'
+  }
+  const dsh = { id: 'dsh', status: dshInstalled ? 'pass' : 'warn', detail: dshDetail }
   const git = { id: 'git', status: hasCommand('git') ? 'pass' : 'warn', detail: 'git is needed for commits/releases' }
   const checks = [node, npm, dsh, git]
   const failed = checks.filter(c => c.status === 'fail').length
