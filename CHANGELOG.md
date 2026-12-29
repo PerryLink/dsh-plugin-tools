@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.2.18] - 2026-12-29
+
+- feat(tools): register `dsh-plugin-guide` and `dsh-standards` in the known tool roster; update the `dsh-codemod` role to legAB-legF and resolve `dsh-standards` as a package/bin.
+- chore(doctor): require Node 24 and report the DSH 0.4.0-rc.1 host Node range.
+
 ## [0.2.17] - 2026-12-27
 
 - Compatibility: support DeepSeek Harness `0.4.0-rc.1` and Node `>=24.9.0 <25 || >=26.13.1`.

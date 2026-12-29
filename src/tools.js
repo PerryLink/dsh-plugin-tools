@@ -8,11 +8,12 @@ export const KNOWN = [
   { id: 'ready', pkg: 'dsh-plugin-ready', bin: 'dsh-ready', role: 'static preflight' },
   { id: 'dev', pkg: 'dsh-plugin-dev', bin: 'dsh-dev', role: 'unified dispatcher' },
   { id: 'tools', pkg: 'dsh-plugin-tools', bin: 'dsh-tools', role: 'toolchain manager' },
-  { id: 'primer', pkg: 'dsh-primer', bin: null, role: 'learn/plan/scaffold knowledge' },
+  { id: 'primer', pkg: 'dsh-primer', bin: null, role: 'learn/plan/scaffold knowledge (version matrix & lessons)' },
+  { id: 'guide', pkg: 'dsh-plugin-guide', bin: null, role: 'ENTRY/FLOW/BOOST guide & host deltas (0.4.0-rc.1)' },
   { id: 'clinic', pkg: 'dsh-clinic', bin: 'dsh-clinic', role: 'static + host-contract checks' },
   { id: 'test-drive', pkg: 'dsh-test-drive', bin: null, role: 'isolated install/smoke (C3)' },
-  { id: 'codemod', pkg: 'dsh-codemod', bin: 'dsh-codemod', role: 'version migration' },
-  { id: 'standards', pkg: null, bin: null, role: 'ENTRY/FLOW/BOOST spec and entry-validate' },
+  { id: 'codemod', pkg: 'dsh-codemod', bin: 'dsh-codemod', role: 'version migration (legAB..legF)' },
+  { id: 'standards', pkg: 'dsh-standards', bin: 'dsh-standards', role: 'ENTRY/FLOW/BOOST conformance checker & release SSOT' },
 ]
 
 export function usage() {
@@ -62,7 +63,7 @@ export function list() {
 
 export function doctor() {
   const major = Number(process.versions.node.split('.')[0])
-  const node = { id: 'node', status: major >= 20 ? 'pass' : 'fail', detail: `Node ${process.versions.node}; >=20 required` }
+  const node = { id: 'node', status: major >= 24 ? 'pass' : 'fail', detail: `Node ${process.versions.node}; DSH 0.4.0-rc.1 host requires ^24.22.3 || >=26.13.1 (plugins >=24.9.0 <25 || >=26.13.1)` }
   const npm = { id: 'npm', status: hasCommand('npm') ? 'pass' : 'fail', detail: 'npm is required for publishing' }
   const dshInstalled = hasCommand('dsh')
   let dshDetail = 'dsh CLI is needed for profile/host tests'
