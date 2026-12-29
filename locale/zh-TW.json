@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "外掛工具",
+    "description": "一條命令盤點 DSH 外掛開發工具鏈：列出已安裝狀態、診斷 Node/npm/dsh/git 前提環境，並輸出可直接複製執行的安裝與更新命令。",
+    "detail": "零相依、離線運行的工具鏈目錄與體檢 CLI（list / doctor / install / update），支援 --json 機器可讀輸出（schema: dsh-plugin-tools/1），所有安裝命令均以僅列印模式交由開發者手動確認執行。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Outils de plugin",
+    "description": "Une commande pour inspecter la chaîne d'outils de développement de plugins DeepSeek Harness : lister l'état d'installation, vérifier les prérequis Node/npm/dsh/git et afficher des commandes d'installation et de mise à jour prêtes à copier.",
+    "detail": "Répertoire CLI hors ligne sans dépendance et diagnostic d'environnement (list, doctor, install, update) avec sortie --json (schema: dsh-plugin-tools/1) affichant les commandes npm exactes à exécuter manuellement."
+  }
+}

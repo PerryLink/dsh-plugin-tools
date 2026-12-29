@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "プラグインツール",
+    "description": "DeepSeek Harness プラグイン開発ツールチェーンを 1 コマンドで点検：インストール状況の一覧表示、Node/npm/dsh/git の前提診断、そのままコピーできるインストール／更新コマンドを出力。",
+    "detail": "依存関係ゼロ・オフライン動作の CLI ディレクトリ兼環境診断ツール（list / doctor / install / update）。--json 出力（schema: dsh-plugin-tools/1）に対応し、手動実行用の正確な npm コマンドのみを表示します。"
+  }
+}

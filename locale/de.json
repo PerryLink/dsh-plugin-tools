@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin-Tools",
+    "description": "Ein Befehl zur Prüfung der DeepSeek-Harness-Plugin-Toolchain: Installationsstatus auflisten, Node/npm/dsh/git-Voraussetzungen prüfen und kopierfertige Installations- und Update-Befehle ausgeben.",
+    "detail": "Abhängigkeitsfreies Offline-CLI-Verzeichnis samt Umgebungsdiagnose (list, doctor, install, update) mit --json-Ausgabe (schema: dsh-plugin-tools/1), das exakte npm-Befehle zur manuellen Ausführung ausgibt."
+  }
+}
