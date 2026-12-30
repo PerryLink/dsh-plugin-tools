@@ -4,12 +4,12 @@
 
 > **工具链收敛提示**：本工具能力已并入统一开发 CLI **`dsh-dev`**（`dsh-plugin-dev`）。新项目推荐直接使用 `npx dsh-dev tools`；本仓库保留为历史兼容入口（不执行 `npm unpublish`）。
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE) [![npm](https://img.shields.io/npm/v/dsh-plugin-tools?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-plugin-tools) [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-plugin-tools/test.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-plugin-tools/actions/workflows/test.yml) [![Node](https://img.shields.io/badge/node-%E2%89%A524.9-339933?style=flat-square&labelColor=2B3245)](#兼容性) [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-plugin-tools)
+[![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE) [![npm](https://img.shields.io/npm/v/dsh-plugin-tools?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-plugin-tools) [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-plugin-tools/test.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-plugin-tools/actions/workflows/test.yml) [![Node](https://img.shields.io/badge/node-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?style=flat-square&labelColor=2B3245)](#兼容性) [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-plugin-tools)
 
 **简体中文** · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [Français](README-fr.md) · [Русский](README-ru.md) · [Español](README-es.md) · [Português](README-pt.md) · [Deutsch](README-de.md) · [日本語](README-ja.md) · [हिन्दी](README-hi.md) · [配置说明](docs/configuration.md) · [插件家族](docs/family.md)
 
 <!-- automd:compat -->
-**兼容性**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node.js `>=24.9.0 <25 || >=26.13.1` · 许可证 `Apache-2.0` · 最近核验 `dsh-v0.4.0-rc.1`（2026-12-24）
+**兼容性**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已对齐 `0.4.1-alpha.1`）· Node.js `^24.22.3 || >=26.13.1` · 许可证 `Apache-2.0` · 最近核验 `dsh-v0.4.1-alpha.1`（2026-12-29）
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -23,7 +23,7 @@
 
 ### 装完后第一句试试
 
-> 使用 dsh-plugin-tools 对当前工作区执行一次快速检查并输出结构化摘要。
+> 在终端运行 `npx dsh-plugin-tools list` 盘点本机已安装的 9 个 DSH 开发工具，或运行 `dsh-tools doctor` 检查 `node` / `npm` / `dsh` / `git` 开发前提。
 
 ## 简介
 
@@ -94,8 +94,8 @@ dsh-tools update
 
 | 维度 | 要求 |
 |---|---|
-| 目标 DeepSeek Harness | `>=0.4.0-rc.1 <0.5.0-0` |
-| Node.js | `>=24.9.0 <25 || >=26.13.1` |
+| 目标 DeepSeek Harness | `>=0.4.0-rc.1 <0.5.0-0`（已对齐 `0.4.1-alpha.1`） |
+| Node.js | `^24.22.3 \|\| >=26.13.1` |
 | 运行形态 | 零依赖 Node ESM CLI（`bin/dsh-tools.js`） |
 
 ## 扩展与进阶

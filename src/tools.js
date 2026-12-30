@@ -9,7 +9,7 @@ export const KNOWN = [
   { id: 'dev', pkg: 'dsh-plugin-dev', bin: 'dsh-dev', role: 'unified dispatcher' },
   { id: 'tools', pkg: 'dsh-plugin-tools', bin: 'dsh-tools', role: 'toolchain manager' },
   { id: 'primer', pkg: 'dsh-primer', bin: null, role: 'learn/plan/scaffold knowledge (version matrix & lessons)' },
-  { id: 'guide', pkg: 'dsh-plugin-guide', bin: null, role: 'ENTRY/FLOW/BOOST guide & host deltas (0.4.0-rc.1)' },
+  { id: 'guide', pkg: 'dsh-plugin-guide', bin: null, role: 'ENTRY/FLOW/BOOST guide & host deltas (0.4.1-alpha.1)' },
   { id: 'clinic', pkg: 'dsh-clinic', bin: 'dsh-clinic', role: 'static + host-contract checks' },
   { id: 'test-drive', pkg: 'dsh-test-drive', bin: null, role: 'isolated install/smoke (C3)' },
   { id: 'codemod', pkg: 'dsh-codemod', bin: 'dsh-codemod', role: 'version migration (legAB..legF)' },
@@ -53,7 +53,7 @@ export function parse(argv) {
 export function hasCommand(command) {
   if (!command) return null
   const which = process.platform === 'win32' ? 'where' : 'which'
-  const r = spawnSync(which, [command], { encoding: 'utf8', timeout: 3000 })
+  const r = spawnSync(which, [command], { encoding: 'utf8', timeout: 3000, windowsHide: true })
   return r.status === 0
 }
 
@@ -63,12 +63,12 @@ export function list() {
 
 export function doctor() {
   const major = Number(process.versions.node.split('.')[0])
-  const node = { id: 'node', status: major >= 24 ? 'pass' : 'fail', detail: `Node ${process.versions.node}; DSH 0.4.0-rc.1 host requires ^24.22.3 || >=26.13.1 (plugins >=24.9.0 <25 || >=26.13.1)` }
+  const node = { id: 'node', status: major >= 24 ? 'pass' : 'fail', detail: `Node ${process.versions.node}; DSH 0.4.1-alpha.1 host and plugins require ^24.22.3 || >=26.13.1` }
   const npm = { id: 'npm', status: hasCommand('npm') ? 'pass' : 'fail', detail: 'npm is required for publishing' }
   const dshInstalled = hasCommand('dsh')
   let dshDetail = 'dsh CLI is needed for profile/host tests'
   if (dshInstalled) {
-    const ver = spawnSync('dsh', ['--version'], { encoding: 'utf8', timeout: 5000 })
+    const ver = spawnSync('dsh', ['--version'], { encoding: 'utf8', timeout: 5000, windowsHide: true })
     const line = ver.status === 0 && typeof ver.stdout === 'string' ? ver.stdout.trim().split(/\r?\n/u)[0] : ''
     dshDetail = line ? `dsh CLI available (${line})` : 'dsh CLI available'
   }
